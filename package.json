@@ -12,14 +12,14 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.4.10",
-    "astro": "^7.4.14",
-    "marked": "^18.4.0"
+    "astro": "^7.5.2",
+    "marked": "^18.4.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@cloudflare/workers-types": "^5.20261201.1",
-    "@types/node": "^26.6.11",
-    "knip": "^6.50.0",
+    "@cloudflare/workers-types": "^5.20261214.1",
+    "@types/node": "^26.6.12",
+    "knip": "^6.56.0",
     "typescript": "^6.0.3",
     "wrangler": "^4.170.0"
   },
